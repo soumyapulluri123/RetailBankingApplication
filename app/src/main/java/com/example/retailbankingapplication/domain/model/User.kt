@@ -1,5 +1,9 @@
 package com.example.retailbankingapplication.domain.model
 
+import androidx.compose.runtime.Immutable
+
+
+@Immutable
 data class User(
     var id: Int? = null,
     var name: String? = null,

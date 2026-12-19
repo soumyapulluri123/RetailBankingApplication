@@ -1,4 +1,4 @@
-package com.example.retailbankingapplication.presentation.home
+package com.example.retailbankingapplication.presentation.home.bottomtabs
 
 import androidx.annotation.DrawableRes
 import com.example.retailbankingapplication.R

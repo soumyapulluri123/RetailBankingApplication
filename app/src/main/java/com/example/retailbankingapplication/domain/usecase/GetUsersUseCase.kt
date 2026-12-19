@@ -4,7 +4,7 @@ import com.example.retailbankingapplication.domain.UserRepository
 import com.example.retailbankingapplication.domain.model.User
 import javax.inject.Inject
 
-class HomeUseCase @Inject constructor(private val userRepository: UserRepository) {
+class GetUsersUseCase @Inject constructor(private val userRepository: UserRepository) {
     suspend operator fun invoke(): Result<List<User>> {
         return userRepository.getUsers()
     }

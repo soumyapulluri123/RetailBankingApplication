@@ -1,4 +1,4 @@
-package com.example.retailbankingapplication.presentation.home
+package com.example.retailbankingapplication.presentation.home.bottomtabs
 
 import androidx.compose.material3.Icon
 import androidx.compose.material3.NavigationBar

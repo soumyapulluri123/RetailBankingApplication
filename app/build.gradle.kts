@@ -23,9 +23,15 @@ android {
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
     }
-
+    buildFeatures {
+        buildConfig = true
+    }
     buildTypes {
+        debug {
+            buildConfigField("String", "BASE_URL", "https://jsonplaceholder.typicode.com/")
+        }
         release {
+            buildConfigField("String", "BASE_URL", "https://jsonplaceholder.typicode.com/")
             optimization {
                 enable = false
             }

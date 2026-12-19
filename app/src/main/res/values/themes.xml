@@ -2,4 +2,23 @@
 <resources>
 
     <style name="Theme.RetailBankingApplication" parent="android:Theme.Material.Light.NoActionBar" />
+
+
+    <style name="Theme.App.Splash" parent="Theme.SplashScreen">
+        <!-- Background color of the splash screen -->
+        <item name="windowSplashScreenBackground">@color/purple_700
+        </item> <!-- or your brand color -->
+
+        <!-- The icon image displayed in the center -->
+        <item name="windowSplashScreenAnimatedIcon">@drawable/ic_splash_logo</item>
+
+        <!-- Duration the icon animates (if using AnimatedVectorDrawable, max 1000ms recommended) -->
+        <item name="windowSplashScreenAnimationDuration">800</item>
+
+        <!-- Post-splash theme: The actual theme your app uses after the splash finishes -->
+        <item name="postSplashScreenTheme">@style/Theme.RetailBankingApplication</item>
+
+    </style>
+
+
 </resources>

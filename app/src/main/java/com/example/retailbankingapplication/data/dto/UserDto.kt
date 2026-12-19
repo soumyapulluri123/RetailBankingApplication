@@ -36,6 +36,7 @@ data class Geo(
 
 )
 
+fun String.toMaskedNumber(): String = "•••• " + takeLast(4)
 
 fun UserDto.toDomain(): User =
     User(id = id, name = name, username = username, email = email, phone = phone, website = website)
